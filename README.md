@@ -1,4 +1,4 @@
-![Naman Gupta banner](./naman-gupta-banner.svg)
+![Naman Gupta banner](./hero-chalkboard-naman.svg)
 <!--
 **naman9787/naman9787** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
